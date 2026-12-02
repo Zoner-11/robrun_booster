@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Zoner-11/robrun_booster/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20Download-Bone%20Boost-2ea44f?style=for-the-badge" alt="Download Bone Boost">
+    <img src="https://img.shields.io/badge/Download-Bone%20Boost-2ea44f?style=for-the-badge" alt="Download Bone Boost">
   </a>
   &nbsp; Windows 10/11, 64-bit
 </p>
