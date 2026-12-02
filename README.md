@@ -3,8 +3,10 @@
 <p align="center">A safe tweaker for <b>ROB RUN</b> — graphics, Windows and NVIDIA settings in one app.</p>
 
 <p align="center">
-  <a href="https://github.com/Zoner-11/robrun_booster/releases/latest"><b>⬇ Download the latest version</b></a>
-  &nbsp;·&nbsp; Windows 10/11, 64-bit
+  <a href="https://github.com/Zoner-11/robrun_booster/releases/latest">
+    <img src="https://img.shields.io/badge/⬇%20Download-Bone%20Boost-2ea44f?style=for-the-badge" alt="Download Bone Boost">
+  </a>
+  &nbsp; Windows 10/11, 64-bit
 </p>
 
 ---
